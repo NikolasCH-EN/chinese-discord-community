@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
-  <img src="https://img.shields.io/badge/version-1.0.0-green" alt="version 1.0.0">
+  <img src="https://img.shields.io/badge/version-1.1.0-green" alt="version 1.1.0">
   <img src="https://img.shields.io/badge/python-stdlib%20only-yellow" alt="Python stdlib only">
   <img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex%20%7C%20Cursor-purple" alt="works with Claude Code, Codex, Cursor">
 </p>
@@ -94,12 +94,19 @@ chinese-discord-community/
 - **Human register.** Polished, a little cultured, modern and readable. If no human would say it aloud, rewrite it.
 - **Small start.** Under 12 channels until overflow forces a split. Empty rooms kill momentum.
 
+## New in 1.1.0
+
+Four new references: `telegram-variant.md`,
+`moderation-planner.md` (timezone coverage for global members),
+`event-cadence.md` （盘前复盘/周末活动 templates with reminder copy),
+and `health-metrics.md` (what to watch in the first 90 days).
+
 ## Roadmap
 
-- [ ] Telegram variant of the playbook
-- [ ] Moderation shift / timezone coverage planner for global members
-- [ ] Event cadence templates （盘前复盘、周末活动） with reminder copy
-- [ ] Member health metrics: what to watch in the first 90 days
+- [x] Telegram variant of the playbook
+- [x] Moderation shift / timezone coverage planner for global members
+- [x] Event cadence templates （盘前复盘、周末活动） with reminder copy
+- [x] Member health metrics: what to watch in the first 90 days
 
 ## Contributing
 

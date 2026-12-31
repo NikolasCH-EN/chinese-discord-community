@@ -1,6 +1,6 @@
 ---
 name: chinese-discord-community
-version: 1.0.0
+version: 1.1.0
 description: Set up and operate a Chinese-language Discord community that actually survives cold start. Use when the user wants to create or fix a Chinese Discord server （中文社群/群）, configure free bots (Carl-bot, Arcane), design leveling and role systems, write announcements or recruiting copy in Chinese, or prevent DM scams and impersonation in their community.
 ---
 
