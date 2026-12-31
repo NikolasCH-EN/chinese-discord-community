@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <rect width="1200" height="320" rx="24" fill="#1e1f22"/>
+  <rect x="48" y="48" width="1104" height="224" rx="16" fill="#2b2d31"/>
+  <circle cx="110" cy="110" r="34" fill="#5865f2"/>
+  <text x="110" y="124" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="bold" fill="#fff">#</text>
+  <text x="170" y="104" font-family="Arial,sans-serif" font-size="44" font-weight="bold" fill="#f2f3f5">中文 Discord 社群运营</text>
+  <text x="172" y="150" font-family="Arial,sans-serif" font-size="27" fill="#b5bac1">Chinese Discord Community Operations</text>
+  <text x="96" y="222" font-family="Arial,sans-serif" font-size="26" fill="#dbdee1">免费机器人 · 等级体系 · 公告文案 · 防私信诈骗</text>
+  <text x="96" y="258" font-family="Arial,sans-serif" font-size="22" fill="#949ba4">Field-tested setup for communities that survive cold start</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="240" viewBox="0 0 1100 240">
+  <rect width="1100" height="240" rx="16" fill="#1e1f22"/>
+  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+    <rect x="30" y="70" width="180" height="100" rx="12" fill="#5865f2"/>
+    <text x="120" y="112" font-size="21" font-weight="bold" fill="#fff">PLAN</text>
+    <text x="120" y="144" font-size="16" fill="#fff">validate the config</text>
+    <text x="232" y="128" font-size="28" fill="#dbdee1">→</text>
+    <rect x="255" y="70" width="180" height="100" rx="12" fill="#57f287"/>
+    <text x="345" y="112" font-size="21" font-weight="bold" fill="#111">BOTS</text>
+    <text x="345" y="144" font-size="16" fill="#111">free-tier honest</text>
+    <text x="457" y="128" font-size="28" fill="#dbdee1">→</text>
+    <rect x="480" y="70" width="180" height="100" rx="12" fill="#fee75c"/>
+    <text x="570" y="112" font-size="21" font-weight="bold" fill="#111">LEVELING</text>
+    <text x="570" y="144" font-size="16" fill="#111">quiet motivation</text>
+    <text x="682" y="128" font-size="28" fill="#dbdee1">→</text>
+    <rect x="705" y="70" width="180" height="100" rx="12" fill="#eb459e"/>
+    <text x="795" y="112" font-size="21" font-weight="bold" fill="#fff">SAFETY</text>
+    <text x="795" y="144" font-size="16" fill="#fff">anti DM-scam first</text>
+    <text x="907" y="128" font-size="28" fill="#dbdee1">→</text>
+    <rect x="930" y="70" width="150" height="100" rx="12" fill="#ed4245"/>
+    <text x="1005" y="112" font-size="21" font-weight="bold" fill="#fff">LAUNCH</text>
+    <text x="1005" y="144" font-size="16" fill="#fff">alt-account test</text>
+    <text x="550" y="42" font-size="26" font-weight="bold" fill="#f2f3f5">From empty server to surviving community</text>
+    <text x="550" y="212" font-size="19" fill="#949ba4">Safety before launch, not after the first scam.</text>
+  </g>
+</svg>
